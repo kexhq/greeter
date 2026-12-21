@@ -1,8 +1,10 @@
 {
   "version": 1,
-  "kex": {"requirement": ">= 0.3.0", "version": "0.3.4"},
-  "otp": {"requirement": "", "release": 29},
-  "deps": {
-    "greet": {"git": "https://github.com/kexhq/greet", "resolved": "refs/tags/v0.1.0", "commit": "40978fabc4742c8197be5e17ba0a990aa0119c47", "sha256": "101bfa5fcefc80eedab7a6d50d43c6a8379e13d734f17356e78f46b569a477f3", "groups": []}
-  }
+  "workspace": {"members": {"greeter": "."}, "manifest_fingerprint": "3108129e00305a29c2df5ca4f73ffc4057f2e04686e9ecc342169efe6bd5ed66"},
+  "toolchain": {"kex": "0.4.0", "kex_requirement": ">= 0.4.0-rc.6", "otp": 27, "otp_requirement": ""},
+  "packages": {
+    "greet": {"version": "0.1.0", "source": "git", "git": "https://github.com/kexhq/greet", "resolved": "8a82f2322fbda9222aca7433810fbd090e77ef94", "commit": "8a82f2322fbda9222aca7433810fbd090e77ef94", "subdir": ".", "path": "", "sha256": "9a8cd0b039de3e0652f383fdace3e5c71aebfb83d878b24b3ed8d02bde9f9dec", "groups": [], "dependencies": [], "plugins": {}, "workspace": false},
+    "greeter": {"version": "0.1.0", "source": "workspace", "git": "", "resolved": "", "commit": "", "subdir": "", "path": ".", "sha256": "", "groups": [], "dependencies": ["greet"], "plugins": {}, "workspace": true}
+  },
+  "plugins": {"approvals": {}}
 }

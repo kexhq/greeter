@@ -1,10 +1,9 @@
-bundle "greeter" do
+package "greeter" do
   version("0.1.0")
   description("Greet someone from the CLI, using the greet package")
-  kex(">= 0.3.0")
-  entrypoint("src/main.kex")
+  kex(">= 0.4.0-rc.6")
 
-  target("greeter", entrypoint: "src/main.kex")
-  
-  tey("greet", git: "https://github.com/kexhq/greet", tag: "~> 0.1")
+  target("greeter", entrypoint: "src/main.kex", default: true)
+
+  tey("greet", git: "https://github.com/kexhq/greet", ref: "8a82f2322fbda9222aca7433810fbd090e77ef94")
 end
