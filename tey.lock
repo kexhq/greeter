@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "workspace": {"members": {"greeter": "."}, "manifest_fingerprint": "c7e42955bff069b31577c73593af1dbc014e7fab69b24cac524df9533a148731"},
+  "toolchain": {"kex": "0.4.0", "kex_requirement": ">= 0.3.0", "otp": 29, "otp_requirement": ""},
+  "packages": {
+    "greet": {"version": "0.1.1", "source": "git", "git": "https://github.com/kexhq/greet", "resolved": "v0.1.1", "commit": "255318443ebaa4aa244713113e7c404e4def73dd", "subdir": ".", "path": "", "sha256": "41056ad89cbaac12a0e4643fc8d2a668ab1955c10d1e9fc6dac7dbb84e5fed10", "groups": [], "dependencies": [], "plugins": {}, "workspace": false},
+    "greeter": {"version": "0.1.1", "source": "workspace", "git": "", "resolved": "", "commit": "", "subdir": "", "path": ".", "sha256": "", "groups": [], "dependencies": ["greet"], "plugins": {}, "workspace": true}
+  },
+  "plugins": {"approvals": {}}
+}
