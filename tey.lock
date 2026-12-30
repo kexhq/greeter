@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "workspace": {"members": {"greeter": "."}, "manifest_fingerprint": "f8cbe9d04d604add32111f47d5f8993a4520e9626ed995a7ce341684f4eaea2c"},
+  "workspace": {"members": {"greeter": "."}, "manifest_fingerprint": "f9d7c612ae620829eb5d40ec1e23013c8bf454e7ccd4bb3ef7acc49634f29500"},
   "toolchain": {"kex": "0.4.1", "kex_requirement": ">= 0.4.0", "otp": 29, "otp_requirement": ""},
   "packages": {
-    "changesets": {"version": "0.1.0", "source": "git", "git": "https://github.com/kexhq/changesets", "resolved": "main", "commit": "270f85a46e60ed1faad7ea27e76f0fa98b5d8a1a", "subdir": ".", "path": "", "sha256": "6f2dbb07def368ae632b66e0ec1dbbc0f77d500c4ea3cb2039432b203dc8d2a3", "groups": ["dev"], "dependencies": [], "plugins": {"changesets": "6eb377b5cb52d0311cf8191432f307a5dd03e5535146d4ab25a76b0a671045c2"}, "workspace": false},
+    "changesets": {"version": "0.1.0", "source": "git", "git": "https://github.com/kexhq/changesets", "resolved": "refs/tags/v0.1.0", "commit": "efbe009a1731335a99cc5ff3ce07fcf244358961", "subdir": ".", "path": "", "sha256": "0d71edd24ff886d2cb8167b90ddd484dc4ac2df9a045879c6f30b376a9ff640c", "groups": ["dev"], "dependencies": [], "plugins": {"changesets": "6eb377b5cb52d0311cf8191432f307a5dd03e5535146d4ab25a76b0a671045c2"}, "workspace": false},
     "greet": {"version": "0.1.2", "source": "git", "git": "https://github.com/kexhq/greet", "resolved": "refs/tags/v0.1.2", "commit": "c13856bb1419aeab13b5f72b3b88628e1610956d", "subdir": ".", "path": "", "sha256": "654214c065b4cbc7c204837202ff4b7a7ba19084a9f04a386e4db1200d58d35f", "groups": [], "dependencies": [], "plugins": {}, "workspace": false},
     "greeter": {"version": "0.1.1", "source": "workspace", "git": "", "resolved": "", "commit": "", "subdir": "", "path": ".", "sha256": "", "groups": [], "dependencies": ["greet", "changesets"], "plugins": {}, "workspace": true}
   },
