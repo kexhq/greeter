@@ -5,7 +5,7 @@ package "greeter" do
 
   target("greeter", entrypoint: "src/main.kex", default: true)
 
-  tey("greet", git: "https://github.com/kexhq/greet", tag: "~> 0.1")
+  tey("greet", git: "https://github.com/kexhq/greet", tag: "~> 0.1.2")
 
   group :dev do
     tey("changesets", git: "https://github.com/kexhq/changesets", branch: "main")
